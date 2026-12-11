@@ -41,6 +41,19 @@ class Section implements Arrayable
     }
 
     /**
+     * Number of widgets still shown when a collapsible section is collapsed.
+     *
+     * @param int $count
+     * @return self
+     */
+    public function setUncollapsibleWidgetsCount(int $count): Section
+    {
+        $this->payload['uncollapsibleWidgetsCount'] = $count;
+
+        return $this;
+    }
+
+    /**
      * Add one or more widgets to this section.
      *
      * @param \GoogleChatConnector\Widgets\AbstractWidget|\GoogleChatConnector\Widgets\AbstractWidget[] $widget
